@@ -1,8 +1,8 @@
 import axios from "axios";
 
 const api = axios.create({
-//   baseURL: "https://contact-management-api.onrender.com",
-baseURL: "https://localhost:5001",
+  baseURL: "https://contact-management-api-ac2w.onrender.com",
+// baseURL: "http://localhost:8080",
   headers: { "Content-Type": "application/json" },
 });
 

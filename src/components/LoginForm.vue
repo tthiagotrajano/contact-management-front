@@ -70,9 +70,7 @@ const handleSubmit = async () => {
       router.push({ name: "Contacts" });
     }
 
-  } catch (err) {
-    console.log(err);
-    
+  } catch (err) {    
     if (err.response && err.response.status === 404) {
       modalMessage.value = "Usuário ou senha incorreto.";
     } else {
